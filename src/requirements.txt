@@ -1,0 +1,5 @@
+# Dépendances du projet
+# Ce seul package externe est nécessaire pour l'extraction des données PDF :
+pdfplumber>=0.12.0 
+
+# Les modules de la librairie standard Python (re, csv, argparse, etc.) ne nécessitent pas d'installation.
